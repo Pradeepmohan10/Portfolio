@@ -1,0 +1,157 @@
+@import url('https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@1,600&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Clash Display', sans-serif;
+  --font-tech: 'Space Grotesk', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+  --color-brand-red: #FF2A2A;
+
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-pulse-slow: pulseSlow 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-scroll-bounce: scrollBounce 2s ease-in-out infinite;
+
+  @keyframes float {
+
+    0%,
+    100% {
+      transform: translateY(0px) rotate(0deg);
+    }
+
+    50% {
+      transform: translateY(-15px) rotate(2deg);
+    }
+  }
+
+  @keyframes pulseSlow {
+
+    0%,
+    100% {
+      opacity: 0.2;
+      transform: scale(0.95);
+    }
+
+    50% {
+      opacity: 0.8;
+      transform: scale(1.05);
+    }
+  }
+
+  @keyframes scrollBounce {
+
+    0%,
+    100% {
+      transform: translateY(0) translateX(-50%);
+    }
+
+    50% {
+      transform: translateY(10px) translateX(-50%);
+    }
+  }
+}
+
+/* Base resets & Custom utilities */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  background-color: #0b0b0b;
+  color: #ffffff;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* Custom Webkit scrollbar for premium feel */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111111;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #FF2A2A;
+  border-radius: 3px;
+}
+
+/* Text outline utility */
+.text-stroke-white {
+  -webkit-text-stroke: 1.5px #ffffff;
+  color: transparent;
+  transition: all 0.5s ease;
+}
+
+.text-stroke-white:hover {
+  color: #ffffff;
+  -webkit-text-stroke: 1.5px transparent;
+}
+
+/* Background light grid pattern */
+.bg-grid-light {
+  background-size: 60px 60px;
+  background-image:
+    linear-gradient(to right, rgba(0, 0, 0, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.03) 1px, transparent 1px);
+}
+
+/* Hide scrollbar utility */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom selection color */
+::selection {
+  background: #FF2A2A;
+  color: #ffffff;
+}
+
+/* Typewriter Cursor animation */
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+.typewriter-cursor {
+  border-right: 2px solid #FF2A2A;
+  animation: blink 0.75s step-end infinite;
+}
+
+/* Drift animation for background ambient glowing orbs */
+@keyframes drift {
+  0%, 100% { transform: translate(0px, 0px) scale(1); }
+  25% { transform: translate(40px, -60px) scale(1.1); }
+  50% { transform: translate(-30px, 45px) scale(0.95); }
+  75% { transform: translate(35px, 25px) scale(1.05); }
+}
+
+.animate-drift {
+  animation: drift 18s ease-in-out infinite;
+}
+
+/* Glassmorphism Cards */
+.glass-card {
+  background: rgba(255, 255, 255, 0.02);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.glass-card-hover {
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card-hover:hover {
+  background: rgba(255, 42, 42, 0.02);
+  border-color: rgba(255, 42, 42, 0.35);
+  box-shadow: 
+    0 30px 60px -15px rgba(0, 0, 0, 0.8), 
+    0 0 30px rgba(255, 42, 42, 0.15);
+}
