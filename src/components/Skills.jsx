@@ -1,28 +1,38 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Code2, Database, Terminal, Laptop } from 'lucide-react';
+import { Code2, Database, Laptop, Brain, BarChart2, PieChart } from 'lucide-react';
 
 const Skills = () => {
   const skillCategories = [
     {
-      title: "Programming Languages",
-      icon: <Code2 className="text-brand-red w-6 h-6 group-hover:scale-110 transition-transform duration-300" />,
-      skills: ["Java", "Python", "SQL", "HTML", "CSS"]
+      title: "Languages",
+      icon: <Code2 className="text-brand-red w-5 h-5 group-hover:scale-110 transition-transform duration-300" />,
+      skills: ["Python", "SQL", "Java", "HTML", "CSS"]
+    },
+    {
+      title: "Data & EDA",
+      icon: <BarChart2 className="text-brand-red w-5 h-5 group-hover:scale-110 transition-transform duration-300" />,
+      skills: ["Pandas", "NumPy", "Matplotlib"]
+    },
+    {
+      title: "BI & Visualization",
+      icon: <PieChart className="text-brand-red w-5 h-5 group-hover:scale-110 transition-transform duration-300" />,
+      skills: ["Power BI (DAX, Power Query)", "Tableau", "Microsoft Excel (Pivot Tables)"]
+    },
+    {
+      title: "Machine Learning",
+      icon: <Brain className="text-brand-red w-5 h-5 group-hover:scale-110 transition-transform duration-300" />,
+      skills: ["Scikit-learn", "XGBoost", "Logistic Regression", "Random Forest", "Model Evaluation"]
     },
     {
       title: "Databases",
-      icon: <Database className="text-brand-red w-6 h-6 group-hover:scale-110 transition-transform duration-300" />,
+      icon: <Database className="text-brand-red w-5 h-5 group-hover:scale-110 transition-transform duration-300" />,
       skills: ["MySQL", "MongoDB"]
     },
     {
-      title: "Operating Systems",
-      icon: <Terminal className="text-brand-red w-6 h-6 group-hover:scale-110 transition-transform duration-300" />,
-      skills: ["Windows", "Linux"]
-    },
-    {
-      title: "Tools & Technologies",
-      icon: <Laptop className="text-brand-red w-6 h-6 group-hover:scale-110 transition-transform duration-300" />,
-      skills: ["Git", "GitHub", "Jira", "Figma", "TestComplete", "Odoo", "Microsoft Office Suite"]
+      title: "Tools",
+      icon: <Laptop className="text-brand-red w-5 h-5 group-hover:scale-110 transition-transform duration-300" />,
+      skills: ["Git", "GitHub", "Jira", "Figma", "Jupyter Notebook", "VS Code"]
     }
   ];
 
@@ -61,7 +71,7 @@ const Skills = () => {
         </div>
 
         {/* Skills Cards Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 relative z-10">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 relative z-10">
           {skillCategories.map((category, idx) => (
             <motion.div
               key={idx}
@@ -70,21 +80,21 @@ const Skills = () => {
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.7, type: 'spring', stiffness: 50, delay: idx * 0.1 }}
               whileHover={{ y: -8 }}
-              className="glass-card border border-white/5 rounded-[2rem] p-8 md:p-10 shadow-2xl relative overflow-hidden group hover:border-brand-red/50 hover:shadow-[0_0_50px_rgba(255,42,42,0.15)] transition-all duration-500"
+              className="bg-white border border-neutral-100 rounded-3xl p-6 md:p-8 shadow-[0_8px_30px_rgba(0,0,0,0.02)] relative overflow-hidden group hover:border-brand-red/40 hover:shadow-[0_20px_50px_rgba(255,42,42,0.12)] transition-all duration-500"
             >
               {/* Decorative side accent lines inside cards */}
               <div className="absolute top-0 left-0 w-full h-[1.5px] bg-gradient-to-r from-transparent via-brand-red/35 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
               <div className="absolute bottom-0 right-0 w-[1.5px] h-20 bg-gradient-to-b from-transparent to-brand-red/35 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
 
               {/* Card Hover Radial Glow */}
-              <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_30%,rgba(255,42,42,0.05),transparent_70%)] opacity-0 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none" />
+              <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_30%,rgba(255,42,42,0.02),transparent_70%)] opacity-0 group-hover:opacity-100 transition-opacity duration-700 pointer-events-none" />
 
-              <div className="flex items-center gap-5 mb-8 relative z-10">
+              <div className="flex items-center gap-4 mb-6 relative z-10">
                 {/* Glowing Icon Container */}
-                <div className="w-14 h-14 rounded-2xl bg-neutral-900/50 flex items-center justify-center border border-neutral-800 group-hover:border-brand-red/50 group-hover:bg-brand-red/10 group-hover:shadow-[0_0_20px_rgba(255,42,42,0.2)] transition-all duration-500">
+                <div className="w-12 h-12 rounded-xl bg-neutral-50 flex items-center justify-center border border-neutral-200/60 group-hover:border-brand-red/40 group-hover:bg-brand-red/5 group-hover:shadow-[0_0_20px_rgba(255,42,42,0.1)] transition-all duration-500">
                   {category.icon}
                 </div>
-                <h3 className="font-display font-bold text-xl text-white tracking-wide uppercase">
+                <h3 className="font-display font-bold text-xl text-neutral-900 tracking-wide uppercase">
                   {category.title}
                 </h3>
               </div>
@@ -98,14 +108,14 @@ const Skills = () => {
                     whileInView={{ scale: 1, opacity: 1 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.4, delay: (idx * 0.1) + (sIdx * 0.05) }}
-                    whileHover={{ 
-                      scale: 1.08, 
-                      backgroundColor: '#FF2A2A', 
-                      borderColor: '#FF2A2A', 
+                    whileHover={{
+                      scale: 1.08,
+                      backgroundColor: '#FF2A2A',
+                      borderColor: '#FF2A2A',
                       color: '#ffffff',
-                      boxShadow: '0 0 15px rgba(255, 42, 42, 0.4)'
+                      boxShadow: '0 5px 15px rgba(255, 42, 42, 0.3)'
                     }}
-                    className="px-4 py-2 text-xs font-mono uppercase tracking-widest bg-neutral-950/60 border border-neutral-900 text-white/70 rounded-full transition-all duration-300 cursor-default"
+                    className="px-4 py-1.5 text-xs font-mono uppercase tracking-widest bg-emerald-50 border border-emerald-200/80 text-emerald-800 rounded-full transition-all duration-300 cursor-default"
                   >
                     {skill}
                   </motion.span>

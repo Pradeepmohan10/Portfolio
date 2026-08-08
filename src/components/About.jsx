@@ -78,7 +78,7 @@ const About = () => {
             <div className="w-full text-center mt-6 space-y-1">
               <span className="text-[10px] tracking-[0.3em] uppercase font-bold text-brand-red">Developer Pass</span>
               <h3 className="font-display text-xl font-bold text-white tracking-tight uppercase">Pradeep. M</h3>
-              <p className="text-xs text-white/50 tracking-wider">Data Engineer</p>
+              <p className="text-xs text-white/50 tracking-wider">Data Analyst</p>
             </div>
 
             {/* Simulated Badge Barcode */}
@@ -120,10 +120,10 @@ const About = () => {
             className="space-y-6 text-lg md:text-xl text-white/95 font-light leading-relaxed max-w-2xl"
           >
             <p>
-              I am <strong className="font-bold text-black uppercase tracking-wide">Pradeep M.</strong>, an Integrated M.Tech Software Engineering student at Vellore Institute of Technology (VIT). I specialize in designing scalable database management structures, analyzing large data systems, and automation testing.
+              I am <strong className="font-bold text-black uppercase tracking-wide">Pradeep M.</strong>, an Integrated M.Tech Software Engineering graduate from Vellore Institute Of Technology (VIT) with a passion for transforming data into actionable insights.
             </p>
             <p className="text-white/90">
-              My technology playground includes <span className="text-white font-semibold underline decoration-black decoration-2 underline-offset-4">Java</span>, <span className="text-white font-semibold underline decoration-black decoration-2 underline-offset-4">Python</span>, and <span className="text-white font-semibold underline decoration-black decoration-2 underline-offset-4">SQL</span> databases (MySQL & MongoDB). I am also skilled in automation tools like <span className="text-white font-semibold">Robot Framework</span> and <span className="text-white font-semibold">TestComplete</span>.
+              I specialize in data analysis, visualization, and business intelligence using <strong className="font-bold underline decoration-white decoration-2 underline-offset-4 text-white">Python</strong>, <strong className="font-bold underline decoration-white decoration-2 underline-offset-4 text-white">SQL</strong>, <strong className="font-bold underline decoration-white decoration-2 underline-offset-4 text-white">Power BI</strong>, <strong className="font-bold underline decoration-white decoration-2 underline-offset-4 text-white">Excel</strong>, and <strong className="font-bold underline decoration-white decoration-2 underline-offset-4 text-white">MySQL</strong> to solve real-world problems through data-driven decision-making.
             </p>
           </motion.div>
 
@@ -139,25 +139,11 @@ const About = () => {
               Core Stack
             </span>
             <div className="flex items-center gap-6 md:gap-8">
-              {/* Java SVG Logo */}
+              {/* Python SVG Logo */}
               <motion.div
                 whileHover={{ scale: 1.15, rotate: 10 }}
                 className="animate-float flex items-center justify-center w-20 h-20 bg-black/30 backdrop-blur-md rounded-2xl border border-white/10 shadow-[0_15px_30px_rgba(0,0,0,0.3)] cursor-pointer hover:border-white/50 transition-all duration-300"
-              >
-                <svg viewBox="0 0 24 24" className="w-12 h-12 text-white fill-none stroke-current" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-                  <path d="M18 8h1a4 4 0 0 1 0 8h-1" />
-                  <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z" />
-                  <path d="M6 1v3" />
-                  <path d="M10 1v3" />
-                  <path d="M14 1v3" />
-                </svg>
-              </motion.div>
-
-              {/* Python SVG Logo */}
-              <motion.div
-                whileHover={{ scale: 1.15, rotate: -10 }}
-                className="animate-float flex items-center justify-center w-20 h-20 bg-black/30 backdrop-blur-md rounded-2xl border border-white/10 shadow-[0_15px_30px_rgba(0,0,0,0.3)] cursor-pointer hover:border-white/50 transition-all duration-300"
-                style={{ animationDelay: '1s' }}
+                title="Python"
               >
                 <svg viewBox="0 0 24 24" className="w-12 h-12 text-white fill-none stroke-current" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
                   <path d="M12 2H9a5 5 0 0 0-5 5v3a5 5 0 0 0 5 5h6a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3h-3a5 5 0 0 1-5-5" />
@@ -167,16 +153,31 @@ const About = () => {
                 </svg>
               </motion.div>
 
-              {/* Database SVG Logo */}
+              {/* SQL SVG Logo */}
               <motion.div
-                whileHover={{ scale: 1.15, rotate: 8 }}
+                whileHover={{ scale: 1.15, rotate: -10 }}
                 className="animate-float flex items-center justify-center w-20 h-20 bg-black/30 backdrop-blur-md rounded-2xl border border-white/10 shadow-[0_15px_30px_rgba(0,0,0,0.3)] cursor-pointer hover:border-white/50 transition-all duration-300"
-                style={{ animationDelay: '2s' }}
+                style={{ animationDelay: '1s' }}
+                title="SQL / Database"
               >
                 <svg viewBox="0 0 24 24" className="w-12 h-12 text-white fill-none stroke-current" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
                   <ellipse cx="12" cy="5" rx="9" ry="3" />
                   <path d="M3 5v6c0 1.66 4 3 9 3s9-1.34 9-3V5" />
                   <path d="M3 11v6c0 1.66 4 3 9 3s9-1.34 9-3v-6" />
+                </svg>
+              </motion.div>
+
+              {/* PowerBI SVG Logo */}
+              <motion.div
+                whileHover={{ scale: 1.15, rotate: 8 }}
+                className="animate-float flex items-center justify-center w-20 h-20 bg-black/30 backdrop-blur-md rounded-2xl border border-white/10 shadow-[0_15px_30px_rgba(0,0,0,0.3)] cursor-pointer hover:border-white/50 transition-all duration-300"
+                style={{ animationDelay: '2s' }}
+                title="Power BI"
+              >
+                <svg viewBox="0 0 24 24" className="w-12 h-12 text-white fill-none stroke-current" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+                  <rect x="3" y="14" width="4" height="6" rx="1" />
+                  <rect x="10" y="8" width="4" height="12" rx="1" />
+                  <rect x="17" y="3" width="4" height="17" rx="1" />
                 </svg>
               </motion.div>
             </div>

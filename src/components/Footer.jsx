@@ -98,21 +98,17 @@ const Footer = () => {
             </span>
             <span className="text-sm font-light text-emerald-400 flex items-center gap-2 justify-center">
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              Software Engineering
+              Data Analyst
             </span>
             <span className="text-sm font-light text-emerald-400 flex items-center gap-2 justify-center">
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              Automation Testing
+              PowerBI Developer
             </span>
           </div>
 
           {/* Background */}
           <div className="flex flex-col items-center space-y-2.5">
             <span className="text-white/40 text-[10px] font-mono uppercase tracking-[0.2em] mb-2">Background</span>
-            <span className="text-sm font-light text-emerald-400 flex items-center gap-2 justify-center">
-              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              Software Quality Assurance
-            </span>
             <span className="text-sm font-light text-emerald-400 flex items-center gap-2 justify-center">
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
               Academic Training at VIT
@@ -180,7 +176,7 @@ const Footer = () => {
               className="flex items-center gap-4 text-white/70 hover:text-white transition-all duration-300 group font-mono text-xs tracking-widest uppercase border border-neutral-900 bg-[#0c0c0c] hover:border-brand-red hover:bg-brand-red/10 py-4 rounded-full w-80 md:w-[25rem] justify-start px-8 md:px-12 shadow-lg hover:shadow-[0_0_20px_rgba(255,42,42,0.15)]"
             >
               <Mail size={15} className="text-brand-red group-hover:scale-110 transition-transform duration-300 shrink-0" />
-              <span>Email: pradeepmohan1063@gmail.com</span>
+              <span>Email: <span className="lowercase">pradeepmohan1063@gmail.com</span></span>
             </a>
 
             {/* LinkedIn */}

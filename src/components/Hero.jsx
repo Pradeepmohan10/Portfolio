@@ -114,7 +114,7 @@ const Hero = () => {
 
       {/* Content Container aligned at the bottom */}
       <div className="relative max-w-[1440px] mx-auto px-6 md:pl-16 md:pr-12 w-full h-[92vh] z-10 flex flex-col justify-between md:grid md:grid-cols-12 gap-8 md:items-end pb-4 md:pb-6">
-        
+
         {/* Left: Text Content moved to bottom-left with reduced size */}
         <motion.div
           variants={containerVariants}
@@ -131,7 +131,7 @@ const Hero = () => {
               Pradeep. M
             </span>
             <span className="text-white text-xl md:text-4xl font-extrabold block mt-3 font-tech">
-              I'm a <Typewriter texts={["Data Engineer", "Ex-Nokia Intern", "Software Engineer"]} speed={100} delay={2500} />
+              I'm a <Typewriter texts={["Data Engineer", "Data Analyst", "Dashboard Developer", "Ex-Nokia Intern"]} speed={100} delay={2500} />
             </span>
           </motion.h1>
 
@@ -140,7 +140,7 @@ const Hero = () => {
             className="mt-4 max-w-2xl text-xs md:text-sm text-white/85 leading-relaxed font-light hidden md:block"
           >
             I design and build scalable, data-driven solutions and robust backend structures.<br className="hidden md:block" />
-            Proficient in Java, Python, and SQL with hands-on database and automation experience.
+            Proficient in <strong className="font-bold underline decoration-white decoration-2 underline-offset-4 text-white">Python</strong>, <strong className="font-bold underline decoration-white decoration-2 underline-offset-4 text-white">SQL</strong>, <strong className="font-bold underline decoration-white decoration-2 underline-offset-4 text-white">PowerBI</strong> and <strong className="font-bold underline decoration-white decoration-2 underline-offset-4 text-white">Excel</strong> with hands-on database and automation experience.
           </motion.p>
 
           <motion.div variants={itemVariants} className="mt-6 grid grid-cols-3 gap-2 w-full md:flex md:w-auto md:gap-3.5 items-center">
@@ -162,7 +162,7 @@ const Hero = () => {
 
             {/* Download resume */}
             <a
-              href="https://drive.google.com/file/d/169Q7fYQZ-6Z68RdnMe0A5nxuaRDJlJCi/view?usp=drive_link"
+              href="https://drive.google.com/file/d/1GBkj3jU-XDMmmIdy0lUtMuxVOWSNQo50/view?usp=drive_link"
               className="px-2 py-2.5 md:px-6 md:py-3 text-[9px] min-[375px]:text-[10px] md:text-xs rounded-full bg-white text-black font-semibold uppercase tracking-wider transition-all duration-300 hover:scale-105 active:scale-95 hover:shadow-[0_10px_25px_rgba(255,255,255,0.2)] flex items-center justify-center text-center"
               target="_blank"
               rel="noopener noreferrer"
